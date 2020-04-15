@@ -1,0 +1,3 @@
+This is the Wiki for Kwisatz.Haderach - a reusable class library for .NET development.
+
+This page is due to be replaced by a Web-based reference as soon as all XML comments are in place. Coming soon...
